@@ -1,11 +1,37 @@
 # Progression
 
-- Date du contrôle : _à compléter_
+- Date du contrôle : **semaine du 4 janvier** (jour exact _à compléter_)
 - Autres chapitres au programme (binaire, hexadécimal, HTML/CSS…) : _à compléter_
 
 > **Attention aux dates.** En commençant le lundi 28 décembre, le jour 12 tombe le vendredi 8 janvier.
 > D'après le calendrier scolaire, la rentrée est le lundi 4 janvier (à vérifier) : les jours 8 à 12 seraient après les vacances.
 > Le plan est à resserrer si le contrôle a lieu dès la rentrée.
+
+## Plan resserré (contrôle la semaine du 4 janvier)
+
+Il remplace le plan des 12 jours ci-dessous. Dates à fixer dès que le jour du contrôle est connu.
+
+| Séance | Travail | Ressource en complément |
+|---|---|---|
+| 1 | Variables, conditions, boucles (banque A) | Python Tutor pour voir les boucles tourner |
+| 2 | Chaînes (banque B) | CodEx, un exercice sur les chaînes |
+| 3 | Listes et tuples (banque C) | TP « tableaux » du lycée du Parc |
+| 4 | Fonctions, lecture de code, pixel_art (banques D et E) | CodEx, un exercice sur les fonctions |
+| 5 | Sujet blanc chronométré, sur papier | aucune : conditions réelles |
+| 6 | Corrigé et reprise des erreurs | Python Tutor sur les codes ratés |
+
+## Ressources
+
+La banque passe d'abord ; une ressource sert ensuite à s'entraîner davantage.
+
+| Ressource | Pour quoi faire | Lien |
+|---|---|---|
+| CodEx | Exercices progressifs avec correction immédiate | https://codex.forge.apps.education.fr/ |
+| Capytale | Écrire et tester du code en ligne | https://capytale2.ac-paris.fr/web/accueil |
+| Python Tutor | Voir un programme s'exécuter pas à pas | https://pythontutor.com/ |
+| TP « tableaux » (lycée du Parc) | Exercices sur les listes | https://github.com/parc-nsi/premiere-nsi-parc/blob/master/chapitre6/TP/TP-tableaux-source.md |
+| Sujet d'épreuve pratique du bac (Éduscol) | Exercice de listes ; épreuve de Terminale, donc en bonus | https://eduscol.education.fr/sti/sites/eduscol.education.fr.sti/files/concours-examens/16769/16769-23-nsi-27.pdf |
+| futurecoder | Parcours complet de Python, plus long : après le contrôle | https://futurecoder.forge.aeif.fr/ |
 
 ## Plan des 12 jours
 

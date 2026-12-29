@@ -227,3 +227,9 @@ L.append(x)       # JUSTE
 - Fonction appelée sans exister : `poignee(...)` donne une `NameError`. Réflexe : quelle fonction existante fait déjà ce travail ?
 - x et y mélangés dans `goto(x + 7.5, y + h)` : la hauteur est `y + h`, le 7.5 ne sert que pour x.
 - Question à plusieurs parties : compter les questions et répondre à toutes.
+
+**Révision du contrôle, séance 1 (A1)**
+
+- `%` confondu avec `//` : `7 % 2` vaut 1 (le reste), `7 // 2` vaut 3 (le quotient).
+- `=` au lieu de `==` dans une condition.
+- Guillemets oubliés : `return pair` cherche une variable `pair` (`NameError`).
