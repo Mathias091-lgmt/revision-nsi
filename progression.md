@@ -1,24 +1,37 @@
 # Progression
 
-- Date du contrôle : **semaine du 4 janvier** (jour exact _à compléter_)
+- Date du contrôle : **jeudi 7 janvier 2027 ou mardi 12 janvier 2027** (à confirmer ; on se prépare pour le 7)
 - Autres chapitres au programme (binaire, hexadécimal, HTML/CSS…) : _à compléter_
 
 > **Attention aux dates.** En commençant le lundi 28 décembre, le jour 12 tombe le vendredi 8 janvier.
 > D'après le calendrier scolaire, la rentrée est le lundi 4 janvier (à vérifier) : les jours 8 à 12 seraient après les vacances.
 > Le plan est à resserrer si le contrôle a lieu dès la rentrée.
 
-## Plan resserré (contrôle la semaine du 4 janvier)
+## Plan resserré (prêt pour le jeudi 7 janvier)
 
-Il remplace le plan des 12 jours ci-dessous. Dates à fixer dès que le jour du contrôle est connu.
+Il remplace le plan des 12 jours plus bas. Après chaque banque : les exercices Capytale du même chapitre.
 
-| Séance | Travail | Ressource en complément |
-|---|---|---|
-| 1 | Variables, conditions, boucles (banque A) | Python Tutor pour voir les boucles tourner |
-| 2 | Chaînes (banque B) | CodEx, un exercice sur les chaînes |
-| 3 | Listes et tuples (banque C) | TP « tableaux » du lycée du Parc |
-| 4 | Fonctions, lecture de code, pixel_art (banques D et E) | CodEx, un exercice sur les fonctions |
-| 5 | Sujet blanc chronométré, sur papier | aucune : conditions réelles |
-| 6 | Corrigé et reprise des erreurs | Python Tutor sur les codes ratés |
+| Fait | Date | Durée | Travail | Ensuite |
+|---|---|---|---|---|
+| ☐ | mer. 30/12 | 45 min | Fin de la banque A : A3, A1, puis A4 à A9 | Capytale : conditions et boucles |
+| ☐ | jeu. 31/12 | 45 min | Banque B : chaînes | Capytale : chaînes, CodEx |
+| ☐ | ven. 01/01 | – | Repos | |
+| ☐ | sam. 02/01 | 1 h | Banque C : listes et tuples | Capytale : listes, TP du lycée du Parc |
+| ☐ | dim. 03/01 | 1 h | Banques D et E : fonctions, lecture de code, pixel_art | Capytale : fonctions, pixel_art |
+| ☐ | lun. 04/01 | 20 min | Rentrée : relire `erreurs.md`, refaire deux exercices ratés | |
+| ☐ | mar. 05/01 | 1 h | Sujet blanc n°1, sur papier, chronométré | |
+| ☐ | mer. 06/01 | 45 min | Corrigé et reprise des erreurs | |
+| ☐ | **jeu. 07/01** | | **Contrôle (date 1)** | |
+
+Si le contrôle a lieu le mardi 12 janvier :
+
+| Fait | Date | Durée | Travail |
+|---|---|---|---|
+| ☐ | ven. 08/01 | – | Repos |
+| ☐ | sam. 09/01 | 45 min | Exercices ratés des banques et de Capytale |
+| ☐ | dim. 10/01 | 1 h 30 | Sujet blanc n°2, conditions réelles |
+| ☐ | lun. 11/01 | 45 min | Corrigé du n°2 et checklist |
+| ☐ | **mar. 12/01** | | **Contrôle (date 2)** |
 
 ## Ressources
 
@@ -125,3 +138,4 @@ _Rien pour l'instant._
 | Date | Ce que j'ai fait | Ce que j'ai raté | Priorité pour demain |
 |---|---|---|---|
 | 29/12 | Projet « Dessine ta rue » : interrogation blanche, 13,5 / 20 | Types `str` / `int`, coordonnées de la pointe du toit, questions à plusieurs parties | Refaire les questions 5 et 6, puis A1 |
+| 29/12 (soir) | A2 réussi, A3 commencé (questions 1 et 2 justes) | Ordre des tests, `%` et `//` | A3, A1, puis A4 et A5 |
