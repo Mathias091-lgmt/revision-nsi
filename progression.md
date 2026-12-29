@@ -98,3 +98,4 @@ _Rien pour l'instant._
 
 | Date | Ce que j'ai fait | Ce que j'ai raté | Priorité pour demain |
 |---|---|---|---|
+| 29/12 | Projet « Dessine ta rue » : interrogation blanche, 13,5 / 20 | Types `str` / `int`, coordonnées de la pointe du toit, questions à plusieurs parties | Refaire les questions 5 et 6, puis A1 |

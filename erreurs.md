@@ -220,3 +220,10 @@ L.append(x)       # JUSTE
 - Contrainte de l'énoncé non respectée : `goto` utilisé alors que seuls `forward`, `backward`, `left`, `right` étaient autorisés. Réflexe : souligner « uniquement » dans l'énoncé.
 - Limite annoncée mais pas vérifiée : « maximum 4 » dans le message, mais 9 était accepté.
 
+**29/12, interrogation blanche sur le projet**
+
+- `str` et `int` confondus : `int("2")` renvoie `2`, pas `"2"`. `input` renvoie toujours une chaîne.
+- Virgule décimale : `0,5` donne deux arguments, 0 et 5. Juste : `0.5` (ou `1/2`).
+- Fonction appelée sans exister : `poignee(...)` donne une `NameError`. Réflexe : quelle fonction existante fait déjà ce travail ?
+- x et y mélangés dans `goto(x + 7.5, y + h)` : la hauteur est `y + h`, le 7.5 ne sert que pour x.
+- Question à plusieurs parties : compter les questions et répondre à toutes.
