@@ -214,4 +214,9 @@ L.append(x)       # JUSTE
 
 ## Nouvelles erreurs repérées en séance
 
-_Rien pour l'instant._
+**29/12, projet turtle « Dessine ta rue »**
+
+- Virgule oubliée entre deux chaînes : `"red""red"` devient `"redred"`, une couleur qui n'existe pas. Juste : `"red", "red"`.
+- Contrainte de l'énoncé non respectée : `goto` utilisé alors que seuls `forward`, `backward`, `left`, `right` étaient autorisés. Réflexe : souligner « uniquement » dans l'énoncé.
+- Limite annoncée mais pas vérifiée : « maximum 4 » dans le message, mais 9 était accepté.
+
