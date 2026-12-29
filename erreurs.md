@@ -233,3 +233,4 @@ L.append(x)       # JUSTE
 - `%` confondu avec `//` : `7 % 2` vaut 1 (le reste), `7 // 2` vaut 3 (le quotient).
 - `=` au lieu de `==` dans une condition.
 - Guillemets oubliés : `return pair` cherche une variable `pair` (`NameError`).
+- Ordre des `elif` (A2) : commencer par `note >= 10` capture aussi 18. La première condition vraie l'emporte : ranger les seuils du plus grand au plus petit. Corrigé seul au 2e essai.

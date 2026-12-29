@@ -57,7 +57,7 @@ Je coche quand `python verifier.py <ID>` dit OK **et** que je sais refaire l'exe
 ### A. Variables, conditions, boucles
 
 - [ ] A1
-- [ ] A2
+- [x] A2
 - [ ] A3
 - [ ] A4
 - [ ] A5

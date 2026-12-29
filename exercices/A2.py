@@ -11,4 +11,13 @@ Vérifier : python verifier.py A2
 """
 
 def mention(note):
-    pass  # efface cette ligne et écris ton code ici
+    if note >= 16:
+        return "TB"
+    elif note >= 14:
+        return "B"
+    elif note >= 12:
+        return "AB"
+    elif note >= 10:
+        return "P"
+    else:
+        return "ajourné"
