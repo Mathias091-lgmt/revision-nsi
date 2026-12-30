@@ -11,5 +11,5 @@ def somme(n):
     somme=0
     for x in range(1,n+1):
         somme=somme+x
-    return
+    return somme
 print(somme(4))
