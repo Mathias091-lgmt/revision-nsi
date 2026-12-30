@@ -242,3 +242,4 @@ L.append(x)       # JUSTE
 - `elif` trop long : quand on arrive au `elif`, on sait déjà que le test du `if` est faux. Inutile de le redire.
 - `else` mal aligné : il se met sous son `if`, au même niveau.
 - Texte renvoyé différent de l'énoncé : recopier le texte exact, au caractère près.
+- `print(...)` décalé sous la fonction : il en fait partie, et après un `return` il ne s'exécute jamais. Réflexe : les appels de test se collent à la marge.
