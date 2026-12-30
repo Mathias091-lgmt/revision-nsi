@@ -251,3 +251,10 @@ L.append(x)       # JUSTE
 - `print(f(7))` alors que `f` affiche déjà : un `None` apparaît en plus. Appeler seulement `f(7)`.
 - Deux-points après un calcul : ils ne vont qu'après `def`, `if`, `elif`, `else`, `for`, `while`.
 - `return` dans une boucle : la fonction s'arrête au premier tour.
+
+**30/12, exercice A5 (somme de 1 à n)**
+
+- Pas de variable « tirelire » : pour additionner dans une boucle, il faut un `total` créé avant la boucle et modifié à chaque tour.
+- `for n in range(...)` alors que `n` est le paramètre : la valeur donnée est écrasée. Prendre un autre nom, par exemple `x`.
+- `"n + "` entre guillemets : c'est du texte, pas un calcul.
+- `range(0)` est vide : la boucle ne tourne pas, et la fonction renvoie `None`.
