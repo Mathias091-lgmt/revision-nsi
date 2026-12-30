@@ -8,4 +8,7 @@ Vérifier : python verifier.py A1
 """
 
 def pair_ou_impair(n):
-    pass  # efface cette ligne et écris ton code ici
+    if n%2==0:
+        return "pair"
+    else: 
+        return "impair"
