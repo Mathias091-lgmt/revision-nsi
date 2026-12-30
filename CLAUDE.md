@@ -132,8 +132,8 @@ Corrigé détaillé dans `corriges/`. **Ne jamais l'afficher avant qu'il ait ren
 ## 8. À chaque séance
 
 1. Au début : lire `progression.md` et `erreurs.md`.
-2. Pendant : `python verifier.py <ID>` donne OK / KO + indice, sans solution.
+2. Pendant : `python verifier.py <ID>` donne OK / KO + indice, sans solution. Mathias écrit son code dans l'Atelier Python ; quand il dit « j'ai rendu A3 », utiliser le skill `code` (`.claude/skills/code/`).
 3. À la fin : cocher `progression.md`, ajouter à `erreurs.md` toute nouvelle erreur observée.
 4. **Toujours terminer par ce qu'il doit refaire en priorité demain.**
 
-Les fichiers de `exercices/` sont à Mathias : ne pas y écrire de solution, même pour tester.
+Les fichiers de `exercices/` sont à Mathias : ne pas y écrire de solution, même pour tester. Seule sa propre copie y est enregistrée.
