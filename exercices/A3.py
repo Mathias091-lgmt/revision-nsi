@@ -15,4 +15,9 @@ Vérifier : python verifier.py A3
 """
 
 def cinema(a1, a2):
-    pass  # efface cette ligne et écris ton code ici
+    if a1=<18 and a2=<18:
+        return "* euros chacun"
+    elif a1=<18 or a1>18 and a2=<18 or a2>18:
+           return"17 euros en tout"
+           else:
+           return"20 euros en tout"

@@ -234,3 +234,11 @@ L.append(x)       # JUSTE
 - `=` au lieu de `==` dans une condition.
 - Guillemets oubliés : `return pair` cherche une variable `pair` (`NameError`).
 - Ordre des `elif` (A2) : commencer par `note >= 10` capture aussi 18. La première condition vraie l'emporte : ranger les seuils du plus grand au plus petit. Corrigé seul au 2e essai.
+
+**30/12, exercice A3 (cinéma)**
+
+- Signe à l'envers : `=<` n'existe pas en Python. Réflexe : l'écrire comme on le dit, « inférieur ou égal ».
+- « Moins de » et « au plus » confondus. Réflexe : tester la valeur limite, ici 18.
+- `elif` trop long : quand on arrive au `elif`, on sait déjà que le test du `if` est faux. Inutile de le redire.
+- `else` mal aligné : il se met sous son `if`, au même niveau.
+- Texte renvoyé différent de l'énoncé : recopier le texte exact, au caractère près.
