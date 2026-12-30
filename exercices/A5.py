@@ -8,6 +8,8 @@ Vérifier : python verifier.py A5
 """
 
 def somme(n):
-    for n in range(0,):
-        return"n + "
+    somme=0
+    for x in range(1,n+1):
+        somme=somme+x
+    return
 print(somme(4))

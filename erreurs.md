@@ -258,3 +258,4 @@ L.append(x)       # JUSTE
 - `for n in range(...)` alors que `n` est le paramètre : la valeur donnée est écrasée. Prendre un autre nom, par exemple `x`.
 - `"n + "` entre guillemets : c'est du texte, pas un calcul.
 - `range(0)` est vide : la boucle ne tourne pas, et la fonction renvoie `None`.
+- `return` tout seul renvoie `None` : il faut écrire ce qu'on renvoie, juste après, sur la même ligne.
