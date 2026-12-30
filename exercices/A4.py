@@ -15,5 +15,6 @@ Vérifier : python verifier.py A4
 
 def table(n):
     for x in range(1,11):
-        n x x
+        n * x:
+            return
 print(table(7))

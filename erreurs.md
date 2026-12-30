@@ -249,3 +249,5 @@ L.append(x)       # JUSTE
 - `x` écrit pour multiplier : en Python, multiplier s'écrit `*`. La lettre `x` est un nom de variable, ou du texte entre guillemets.
 - Calcul fait mais pas affiché. Réflexe : l'énoncé dit « affiche » → `print` ; « renvoie » → `return`.
 - `print(f(7))` alors que `f` affiche déjà : un `None` apparaît en plus. Appeler seulement `f(7)`.
+- Deux-points après un calcul : ils ne vont qu'après `def`, `if`, `elif`, `else`, `for`, `while`.
+- `return` dans une boucle : la fonction s'arrête au premier tour.
