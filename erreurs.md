@@ -243,3 +243,9 @@ L.append(x)       # JUSTE
 - `else` mal aligné : il se met sous son `if`, au même niveau.
 - Texte renvoyé différent de l'énoncé : recopier le texte exact, au caractère près.
 - `print(...)` décalé sous la fonction : il en fait partie, et après un `return` il ne s'exécute jamais. Réflexe : les appels de test se collent à la marge.
+
+**30/12, exercice A4 (table de multiplication)**
+
+- `x` écrit pour multiplier : en Python, multiplier s'écrit `*`. La lettre `x` est un nom de variable, ou du texte entre guillemets.
+- Calcul fait mais pas affiché. Réflexe : l'énoncé dit « affiche » → `print` ; « renvoie » → `return`.
+- `print(f(7))` alors que `f` affiche déjà : un `None` apparaît en plus. Appeler seulement `f(7)`.

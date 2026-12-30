@@ -14,4 +14,6 @@ Vérifier : python verifier.py A4
 """
 
 def table(n):
-    pass  # efface cette ligne et écris ton code ici
+    for x in range(1,11):
+        n x x
+print(table(7))

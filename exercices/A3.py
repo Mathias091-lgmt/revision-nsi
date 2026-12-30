@@ -15,11 +15,11 @@ Vérifier : python verifier.py A3
 """
 
 def cinema(a1, a2):
-    if a1<=18 and a2<=18:
-        return " 8 euros chacun"
+    if a1<18 and a2<18:
+        return "8 € chacun"
     elif a1<18 or  a2<18 :
-           return"17 euros en tout"
+           return"17 €"
     else:
-        return"20 euros en tout"
+        return"20 €"
     
 print(cinema(16,15))
