@@ -78,6 +78,7 @@ Je coche quand `python verifier.py <ID>` dit OK **et** que je sais refaire l'exe
 - [x] A7
 - [ ] A8
 - [ ] A9
+- [ ] A10 (pyramide centrée, comme à ton éval)
 
 ### B. Chaînes
 

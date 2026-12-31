@@ -71,6 +71,7 @@ Règles de `return` :
 - A7 triangle d'étoiles : n = 3 → `*`, `**`, `***`
 - A8 lignes de + (n, n−2, n−4…) décalées d'un espace : n = 5 → `+++++`, ` +++`, `  +`
 - A9 nombre de divisions entières par 2 avant d'arriver à 1 : n = 20 → 4
+- A10 pyramide centrée (ajout du 31/12, type vu à une éval) : n = 4 → espaces puis 1, 3, 5, 7 étoiles
 
 ### B. Chaînes
 - B1 voyelles de "bonjour" → 3

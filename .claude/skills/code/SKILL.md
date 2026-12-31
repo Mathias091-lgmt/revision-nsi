@@ -11,7 +11,7 @@ L'Atelier Python est une page où Mathias écrit, exécute et vérifie son code,
 - Slug : `31a3858a-cb29-429e-90bb-7012b1f97703`
 - Source : `atelier/index.html`
 
-Exercices : A1 à A9, B1 à B10, C1 à C13, D1 à D9, E1 à E6, et `libre` pour tout le reste (Capytale, essais).
+Exercices : A1 à A10, B1 à B10, C1 à C13, D1 à D9, E1 à E6, et `libre` pour tout le reste (Capytale, essais).
 
 ## S'il veut écrire du code
 
