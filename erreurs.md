@@ -266,3 +266,7 @@ L.append(x)       # JUSTE
 - Deux noms pour la même tirelire : créée avec `somme`, utilisée avec `total`. Réflexe : choisir un nom et entourer chaque apparition sur la feuille.
 - Ligne sous le `for` pas décalée. Réflexe : après chaque `:`, la ligne suivante se décale.
 - `print` à la place de `return`, alors que l'énoncé dit « renvoie ».
+
+**31/12, A3 refait sans aide**
+
+- `<=` à la place de `<` pour « moins de 18 ans » : **deuxième fois**. Réflexe : tester 18 pile avant de rendre.
