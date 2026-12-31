@@ -259,3 +259,10 @@ L.append(x)       # JUSTE
 - `"n + "` entre guillemets : c'est du texte, pas un calcul.
 - `range(0)` est vide : la boucle ne tourne pas, et la fonction renvoie `None`.
 - `return` tout seul renvoie `None` : il faut écrire ce qu'on renvoie, juste après, sur la même ligne.
+
+**31/12, A5 refait sur papier (premier jet)**
+
+- Paramètre oublié : `def somme():` alors que la fonction utilise `n`. Réflexe : recopier l'en-tête de l'énoncé, `somme(n)`.
+- Deux noms pour la même tirelire : créée avec `somme`, utilisée avec `total`. Réflexe : choisir un nom et entourer chaque apparition sur la feuille.
+- Ligne sous le `for` pas décalée. Réflexe : après chaque `:`, la ligne suivante se décale.
+- `print` à la place de `return`, alors que l'énoncé dit « renvoie ».
