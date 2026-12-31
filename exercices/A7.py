@@ -12,4 +12,6 @@ Vérifier : python verifier.py A7
 """
 
 def triangle(n):
-    pass  # efface cette ligne et écris ton code ici
+    for x in range(1,n+1):
+        print("*"* x)
+    return triangle

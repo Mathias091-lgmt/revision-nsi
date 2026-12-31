@@ -270,3 +270,7 @@ L.append(x)       # JUSTE
 **31/12, A3 refait sans aide**
 
 - `<=` à la place de `<` pour « moins de 18 ans » : **deuxième fois**. Réflexe : tester 18 pile avant de rendre.
+
+**31/12, exercice A7 (triangle, réussi)**
+
+- `return triangle` en trop : une fonction qui affiche n'a pas besoin de `return`. Et `triangle` est le nom de la fonction, pas un résultat.

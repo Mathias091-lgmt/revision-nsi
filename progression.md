@@ -75,7 +75,7 @@ Je coche quand `python verifier.py <ID>` dit OK **et** que je sais refaire l'exe
 - [x] A4
 - [x] A5
 - [ ] A6
-- [ ] A7
+- [x] A7
 - [ ] A8
 - [ ] A9
 
@@ -140,3 +140,4 @@ _Rien pour l'instant._
 | 29/12 | Projet « Dessine ta rue » : interrogation blanche, 13,5 / 20 | Types `str` / `int`, coordonnées de la pointe du toit, questions à plusieurs parties | Refaire les questions 5 et 6, puis A1 |
 | 29/12 (soir) | A2 réussi, A3 commencé (questions 1 et 2 justes) | Ordre des tests, `%` et `//` | A3, A1, puis A4 et A5 |
 | 30/12 | A1, A3, A4 et A5 réussis dans l'Atelier Python, avec des indices | `elif` trop large (`a2 > 18`), `<=` au lieu de `<`, `return` à la place de `print`, tirelire (`total`), `return` sans valeur | Refaire A5 puis A3 sur papier sans aide, puis A7, A6 |
+| 31/12 | A5 et A3 refaits de mémoire (presque justes), A7 réussi | Décalage du `return`, `<=` au lieu de `<` pour « moins de », `return` inutile dans A7 | Refaire A5 sur papier, puis A6, A8, A9 et début des chaînes |
